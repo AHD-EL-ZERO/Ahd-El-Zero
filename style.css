@@ -119,17 +119,60 @@ h2 span { color: var(--green); }
 .project-bottom { border-top: 1px solid rgba(255,255,255,.07); padding-top: 15px; color: var(--green); font: 11px var(--mono); letter-spacing: 1px; }
 .project-arrow { font-size: 17px; }
 
-.skills-intro { color: var(--muted); font-size: 15px; margin: -22px 0 32px; }
-.skills-grid { display: grid; grid-template-columns: 1fr 1fr; border-top: 1px solid var(--line); }
-.skill { display: flex; align-items: center; gap: 20px; min-height: 70px; border-bottom: 1px solid rgba(255,255,255,.08); transition: padding .25s ease, background .25s ease; }
-.skill:nth-child(odd) { margin-right: 25px; }
-.skill:nth-child(even) { margin-left: 25px; }
-.skill:hover { padding-left: 10px; background: rgba(181,255,77,.025); }
-.skill-index { color: #657361; font: 11px var(--mono); }
-.skill-name { color: #dce4d9; font-size: 16px; }
-.skill-mark { margin-left: auto; color: var(--green); opacity: 0; transition: opacity .2s ease; }
-.skill:hover .skill-mark { opacity: 1; }
+<div class="section-heading">
+    <p class="eyebrow">03 / LANGUAGES & TECHNOLOGIES</p>
+    <h2>My Coding <span>Toolkit.</span></h2>
+</div>
 
+<p class="skills-intro">
+    Technologies and programming languages
+    I'm learning and exploring.
+</p>
+
+<div class="skills-grid">
+
+    <div class="skill-card">
+        <span class="skill-number">01</span>
+        <div class="skill-info">
+            <h3>HTML</h3>
+            <p>Web Structure</p>
+        </div>
+        <span class="skill-symbol">&lt;/&gt;</span>
+    </div>
+
+    <div class="skill-card">
+        <span class="skill-number">02</span>
+        <div class="skill-info">
+            <h3>CSS</h3>
+            <p>Web Styling</p>
+        </div>
+        <span class="skill-symbol">#</span>
+    </div>
+
+    <div class="skill-card">
+        <span class="skill-number">03</span>
+        <div class="skill-info">
+            <h3>C++</h3>
+            <p>Programming</p>
+        </div>
+        <span class="skill-symbol">{ }</span>
+    </div>
+
+    <div class="skill-card">
+        <span class="skill-number">04</span>
+        <div class="skill-info">
+            <h3>SQL</h3>
+            <p>Database Language</p>
+        </div>
+        <span class="skill-symbol">_</span>
+    </div>
+
+</div>
+
+<p class="coming-soon">
+    <span class="status-dot"></span>
+    MORE TECHNOLOGIES COMING SOON...
+</p>
 .toolkit-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
 .tool { display: flex; flex-direction: column; gap: 8px; padding: 26px 22px; border: 1px solid var(--line); background: var(--surface); transition: border-color .25s ease, transform .25s ease; }
 .tool:hover { border-color: var(--green); transform: translateY(-3px); }
