@@ -129,11 +129,106 @@ h2 span { color: var(--green); }
 .skill:nth-child(odd) { margin-right: 25px; }
 .skill:nth-child(even) { margin-left: 25px; }
 .skill:hover { padding-left: 10px; background: rgba(181,255,77,.025); }
-.skill-index { color: #657361; font: 9px var(--mono); }
 .skill-name { color: #dce4d9; font-size: 14px; }
 .skill-mark { margin-left: auto; color: var(--green); opacity: 0; transition: opacity .2s ease; }
 .skill:hover .skill-mark { opacity: 1; }
+/* ===== CODING TOOLKIT ===== */
 
+.skills-section {
+padding: 100px 0;
+border-bottom: 1px solid rgba(255,255,255,0.07);
+}
+
+.skills-section .section-heading {
+margin-bottom: 25px;
+}
+
+.skills-intro {
+color: #929b91;
+font-size: 13px;
+margin-bottom: 35px;
+}
+
+.skills-grid {
+display: grid;
+grid-template-columns: repeat(2, 1fr);
+gap: 15px;
+}
+
+.skill-card {
+display: flex;
+align-items: center;
+gap: 20px;
+padding: 22px;
+min-height: 105px;
+
+background: rgba(13,18,15,0.9);
+border: 1px solid rgba(181,255,77,0.13);
+
+transition: 0.3s ease;
+}
+
+.skill-card:hover {
+border-color: #b5ff4d;
+transform: translateY(-4px);
+box-shadow: 0 0 20px rgba(181,255,77,0.08);
+}
+
+.skill-number {
+color: #71806d;
+font: 10px "DM Mono", monospace;
+}
+
+.skill-info {
+flex: 1;
+}
+
+.skill-info h3 {
+color: #f1f5ef;
+font-size: 20px;
+margin: 0;
+}
+
+.skill-info p {
+color: #929b91;
+font-size: 11px;
+margin: 3px 0 0;
+}
+
+.skill-symbol {
+color: #b5ff4d;
+font: 20px "DM Mono", monospace;
+text-shadow: 0 0 12px rgba(181,255,77,0.4);
+}
+
+.coming-soon {
+margin-top: 30px;
+color: #71806d;
+font: 9px "DM Mono", monospace;
+letter-spacing: 1px;
+}
+
+.coming-soon .status-dot {
+display: inline-block;
+margin-right: 8px;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 600px) {
+
+.skills-section {
+    padding: 70px 0;
+}
+
+.skills-grid {
+    grid-template-columns: 1fr;
+}
+
+.skill-card {
+    min-height: 90px;
+}
+}
 .contact-section { border-bottom: 0; padding-bottom: 80px; }
 .contact-panel { display: flex; align-items: end; justify-content: space-between; gap: 30px; padding: 48px; border: 1px solid rgba(181,255,77,.2); background: radial-gradient(ellipse at 90% 0%, rgba(181,255,77,.08), transparent 42%), rgba(13,18,15,.9); }
 .contact-panel .eyebrow { margin-bottom: 17px; }
