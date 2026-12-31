@@ -173,11 +173,7 @@ h2 span { color: var(--green); }
     <span class="status-dot"></span>
     MORE TECHNOLOGIES COMING SOON...
 </p>
-.toolkit-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
-.tool { display: flex; flex-direction: column; gap: 8px; padding: 26px 22px; border: 1px solid var(--line); background: var(--surface); transition: border-color .25s ease, transform .25s ease; }
-.tool:hover { border-color: var(--green); transform: translateY(-3px); }
-.tool strong { color: var(--green); font: 500 23px var(--mono); }
-.tool span { color: var(--muted); font-size: 14px; }
+
 
 .contact-section { border-bottom: 0; padding-bottom: 80px; }
 .contact-panel { display: flex; align-items: end; justify-content: space-between; gap: 30px; padding: 48px; border: 1px solid rgba(181,255,77,.2); background: radial-gradient(ellipse at 90% 0%, rgba(181,255,77,.08), transparent 42%), rgba(13,18,15,.9); }
